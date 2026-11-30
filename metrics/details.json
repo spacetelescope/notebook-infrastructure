@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T04:05:35Z",
+  "generated_at": "2026-11-30T19:32:51Z",
   "workflow_name": "Notebook CI - Scheduled",
   "repositories": [
     {
@@ -216,15 +216,15 @@
         "created_at": "2026-11-22T02:13:16Z"
       },
       "summary": {
-        "fail_latest": 9,
-        "pass_latest": 39,
+        "fail_latest": 8,
+        "pass_latest": 40,
         "total_latest": 48,
         "fail_previous": 28,
         "pass_previous": 20,
         "total_previous": 48,
         "new_failures": 2,
-        "resolved_failures": 21,
-        "consistent_failures": 7,
+        "resolved_failures": 22,
+        "consistent_failures": 6,
         "consistent_successes": 18
       },
       "recent_notebooks_60d": [],
@@ -251,6 +251,7 @@
           "notebooks/NIRISS/NIRISS_WFSS_postpipeline/02_Cross_correlation_template.ipynb",
           "notebooks/NIRSpec/cube_fitting/cube_fitting.ipynb",
           "notebooks/NIRSpec/ifu_optimal/ifu_optimal.ipynb",
+          "notebooks/NIRSpec/mos_master_background/Master_Background_MOS_Demo.ipynb",
           "notebooks/NIRSpec/mos_spectroscopy_advanced/MOSspec_advanced.ipynb",
           "notebooks/NIRSpec/optimal_extraction/Spectral_Extraction-static.ipynb",
           "notebooks/cross_instrument/photometry_extragalactic/imviz.ipynb",
@@ -261,7 +262,6 @@
           "notebooks/MIRI/psf_photometry/miri_spacephot.ipynb",
           "notebooks/NIRCam/psf_photometry_with_space_phot/nircam_spacephot.ipynb",
           "notebooks/NIRSpec/IFU_cube_continuum_fit/NGC4151_FeII_ContinuumFit.ipynb",
-          "notebooks/NIRSpec/mos_master_background/Master_Background_MOS_Demo.ipynb",
           "notebooks/cross_instrument/photometry_extragalactic/photutils_example.ipynb",
           "notebooks/cross_instrument/rgb_imviz/imviz_rgb_carina.ipynb"
         ],
@@ -391,40 +391,39 @@
         "created_at": "2026-11-22T02:15:24Z"
       },
       "summary": {
-        "fail_latest": 5,
-        "pass_latest": 13,
+        "fail_latest": 0,
+        "pass_latest": 18,
         "total_latest": 18,
         "fail_previous": 0,
         "pass_previous": 18,
         "total_previous": 18,
-        "new_failures": 5,
+        "new_failures": 0,
         "resolved_failures": 0,
         "consistent_failures": 0,
-        "consistent_successes": 13
+        "consistent_successes": 18
       },
       "recent_notebooks_60d": [],
       "details": {
-        "new_failures": [
-          "notebooks/MIRI/Imaging/JWPipeNB-MIRI-imaging.ipynb",
-          "notebooks/MIRI/MRS/JWPipeNB-MIRI-MRS.ipynb",
-          "notebooks/NIRCAM/LW_Grism_Time_Series/JWPipeNB-NIRCam-LWGTS.ipynb",
-          "notebooks/NIRCAM/WFSS/JWPipeNB-nircam-wfss.ipynb",
-          "notebooks/NIRSPEC/FSlit/JWPipeNB-NIRSpec-FS.ipynb"
-        ],
+        "new_failures": [],
         "resolved_failures": [],
         "consistent_failures": [],
         "consistent_successes": [
           "notebooks/MIRI/Coronagraphy/JWPipeNB-MIRI-Coron.ipynb",
           "notebooks/MIRI/Imaging-TSO/JWPipeNB-MIRI-imaging-TSO.ipynb",
+          "notebooks/MIRI/Imaging/JWPipeNB-MIRI-imaging.ipynb",
           "notebooks/MIRI/LRS-slit/JWPipeNB-MIRI-LRS-slit.ipynb",
           "notebooks/MIRI/LRS-slitless-TSO/JWPipeNB-MIRI-LRS-slitless-TSO.ipynb",
+          "notebooks/MIRI/MRS/JWPipeNB-MIRI-MRS.ipynb",
           "notebooks/NIRCAM/Coronagraphy/JWPipeNB-nircam-coronagraphy.ipynb",
           "notebooks/NIRCAM/Imaging/JWPipeNB-nircam-imaging.ipynb",
+          "notebooks/NIRCAM/LW_Grism_Time_Series/JWPipeNB-NIRCam-LWGTS.ipynb",
+          "notebooks/NIRCAM/WFSS/JWPipeNB-nircam-wfss.ipynb",
           "notebooks/NIRISS/AMI/JWPipeNB-niriss-ami.ipynb",
           "notebooks/NIRISS/Imaging/JWPipeNB-niriss-imaging.ipynb",
           "notebooks/NIRISS/SOSS/JWPipeNB-niriss-soss.ipynb",
           "notebooks/NIRISS/WFSS/JWPipeNB-niriss-wfss.ipynb",
           "notebooks/NIRSPEC/BOTS/JWPipeNB-NIRSpec-BOTS.ipynb",
+          "notebooks/NIRSPEC/FSlit/JWPipeNB-NIRSpec-FS.ipynb",
           "notebooks/NIRSPEC/IFU/JWPipeNB-NIRSpec-IFU.ipynb",
           "notebooks/NIRSPEC/MOS/JWPipeNB-NIRSpec-MOS.ipynb"
         ],
