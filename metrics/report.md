@@ -1,6 +1,6 @@
 # Notebook CI – Latest vs Previous Run Comparison
 
-_Generated 2026-11-30 04:05 UTC_
+_Generated 2026-11-30 19:32 UTC_
 
 Workflow name: `Notebook CI - Scheduled`
 
@@ -10,9 +10,9 @@ Workflow name: `Notebook CI - Scheduled`
 |---|---|---|---:|---:|---:|---:|
 | `spacetelescope/hellouniverse` | [#44](https://github.com/spacetelescope/hellouniverse/actions/runs/46214645127) | [#43](https://github.com/spacetelescope/hellouniverse/actions/runs/44974934689) | 0 | 0 | 1 | 1 |
 | `spacetelescope/mast_notebooks` | [#65](https://github.com/spacetelescope/mast_notebooks/actions/runs/46215086419) | [#64](https://github.com/spacetelescope/mast_notebooks/actions/runs/44975386357) | 0 | 38 | 7 | 7 |
-| `spacetelescope/jdat_notebooks` | [#56](https://github.com/spacetelescope/jdat_notebooks/actions/runs/46214792528) | [#55](https://github.com/spacetelescope/jdat_notebooks/actions/runs/44975052644) | 2 | 21 | 7 | 9 |
+| `spacetelescope/jdat_notebooks` | [#56](https://github.com/spacetelescope/jdat_notebooks/actions/runs/46214792528) | [#55](https://github.com/spacetelescope/jdat_notebooks/actions/runs/44975052644) | 2 | 22 | 6 | 8 |
 | `spacetelescope/roman_notebooks` | [#54](https://github.com/spacetelescope/roman_notebooks/actions/runs/46214785093) | [#53](https://github.com/spacetelescope/roman_notebooks/actions/runs/44975049160) | 2 | 3 | 0 | 2 |
-| `spacetelescope/jwst-pipeline-notebooks` | [#45](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/46214957591) | [#44](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/44975229493) | 5 | 0 | 0 | 5 |
+| `spacetelescope/jwst-pipeline-notebooks` | [#45](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/46214957591) | [#44](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/44975229493) | 0 | 0 | 0 | 0 |
 
 ## Per-Repository Details
 
@@ -185,19 +185,19 @@ _No new failures_ ✅
 
 | | Run | Date | Pass | Fail | Total |
 |---|---|---|---|---|---|
-| **Latest** | [#56](https://github.com/spacetelescope/jdat_notebooks/actions/runs/46214792528) | 2026-11-29 | 39 | 9 | 48 |
+| **Latest** | [#56](https://github.com/spacetelescope/jdat_notebooks/actions/runs/46214792528) | 2026-11-29 | 40 | 8 | 48 |
 | **Previous** | [#55](https://github.com/spacetelescope/jdat_notebooks/actions/runs/44975052644) | 2026-11-22 | 20 | 28 | 48 |
 
 - **New failures:** 2
-- **Resolved failures:** 21
-- **Consistent failures:** 7
+- **Resolved failures:** 22
+- **Consistent failures:** 6
 
 ### 🔴 New Failures (2)
 
 - `execute-all / process-notebooks (notebooks/cross_instrument/update_pure_parallel_wcs/NIRISS_correct_pure_parall...`
 - `notebooks/jdaviz_demo/notebooks/Imviz.ipynb`
 
-### 🟢 Resolved Failures (21)
+### 🟢 Resolved Failures (22)
 
 - `execute-all / process-notebooks (notebooks/NIRCam/NIRCam_PSF-matched_photometry/NIRCam_PSF_matched_multiband_ph...`
 - `execute-all / process-notebooks (notebooks/NIRISS/NIRISS_WFSS_postpipeline/01_Combine_and_normalize_1D_spectra....`
@@ -216,18 +216,18 @@ _No new failures_ ✅
 - `notebooks/NIRISS/NIRISS_WFSS_postpipeline/02_Cross_correlation_template.ipynb`
 - `notebooks/NIRSpec/cube_fitting/cube_fitting.ipynb`
 - `notebooks/NIRSpec/ifu_optimal/ifu_optimal.ipynb`
+- `notebooks/NIRSpec/mos_master_background/Master_Background_MOS_Demo.ipynb`
 - `notebooks/NIRSpec/mos_spectroscopy_advanced/MOSspec_advanced.ipynb`
 - `notebooks/NIRSpec/optimal_extraction/Spectral_Extraction-static.ipynb`
 - `notebooks/cross_instrument/photometry_extragalactic/imviz.ipynb`
 - `notebooks/example_notebook/example_notebook.ipynb`
 
-### 🟡 Consistent Failures (7)
+### 🟡 Consistent Failures (6)
 
 - `notebooks/MIRI/psf_photometry/miri_photutils.ipynb`
 - `notebooks/MIRI/psf_photometry/miri_spacephot.ipynb`
 - `notebooks/NIRCam/psf_photometry_with_space_phot/nircam_spacephot.ipynb`
 - `notebooks/NIRSpec/IFU_cube_continuum_fit/NGC4151_FeII_ContinuumFit.ipynb`
-- `notebooks/NIRSpec/mos_master_background/Master_Background_MOS_Demo.ipynb`
 - `notebooks/cross_instrument/photometry_extragalactic/photutils_example.ipynb`
 - `notebooks/cross_instrument/rgb_imviz/imviz_rgb_carina.ipynb`
 
@@ -333,20 +333,16 @@ _No consistent failures_ ✅
 
 | | Run | Date | Pass | Fail | Total |
 |---|---|---|---|---|---|
-| **Latest** | [#45](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/46214957591) | 2026-11-29 | 13 | 5 | 18 |
+| **Latest** | [#45](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/46214957591) | 2026-11-29 | 18 | 0 | 18 |
 | **Previous** | [#44](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/44975229493) | 2026-11-22 | 18 | 0 | 18 |
 
-- **New failures:** 5
+- **New failures:** 0
 - **Resolved failures:** 0
 - **Consistent failures:** 0
 
-### 🔴 New Failures (5)
+### 🔴 New Failures (0)
 
-- `notebooks/MIRI/Imaging/JWPipeNB-MIRI-imaging.ipynb`
-- `notebooks/MIRI/MRS/JWPipeNB-MIRI-MRS.ipynb`
-- `notebooks/NIRCAM/LW_Grism_Time_Series/JWPipeNB-NIRCam-LWGTS.ipynb`
-- `notebooks/NIRCAM/WFSS/JWPipeNB-nircam-wfss.ipynb`
-- `notebooks/NIRSPEC/FSlit/JWPipeNB-NIRSpec-FS.ipynb`
+_No new failures_ ✅
 
 ### 🟢 Resolved Failures (0)
 
@@ -356,22 +352,27 @@ _No resolved failures_
 
 _No consistent failures_ ✅
 
-### ✅ Consistent Successes (13)
+### ✅ Consistent Successes (18)
 
 <details>
 <summary>Click to expand</summary>
 
 - `notebooks/MIRI/Coronagraphy/JWPipeNB-MIRI-Coron.ipynb`
 - `notebooks/MIRI/Imaging-TSO/JWPipeNB-MIRI-imaging-TSO.ipynb`
+- `notebooks/MIRI/Imaging/JWPipeNB-MIRI-imaging.ipynb`
 - `notebooks/MIRI/LRS-slit/JWPipeNB-MIRI-LRS-slit.ipynb`
 - `notebooks/MIRI/LRS-slitless-TSO/JWPipeNB-MIRI-LRS-slitless-TSO.ipynb`
+- `notebooks/MIRI/MRS/JWPipeNB-MIRI-MRS.ipynb`
 - `notebooks/NIRCAM/Coronagraphy/JWPipeNB-nircam-coronagraphy.ipynb`
 - `notebooks/NIRCAM/Imaging/JWPipeNB-nircam-imaging.ipynb`
+- `notebooks/NIRCAM/LW_Grism_Time_Series/JWPipeNB-NIRCam-LWGTS.ipynb`
+- `notebooks/NIRCAM/WFSS/JWPipeNB-nircam-wfss.ipynb`
 - `notebooks/NIRISS/AMI/JWPipeNB-niriss-ami.ipynb`
 - `notebooks/NIRISS/Imaging/JWPipeNB-niriss-imaging.ipynb`
 - `notebooks/NIRISS/SOSS/JWPipeNB-niriss-soss.ipynb`
 - `notebooks/NIRISS/WFSS/JWPipeNB-niriss-wfss.ipynb`
 - `notebooks/NIRSPEC/BOTS/JWPipeNB-NIRSpec-BOTS.ipynb`
+- `notebooks/NIRSPEC/FSlit/JWPipeNB-NIRSpec-FS.ipynb`
 - `notebooks/NIRSPEC/IFU/JWPipeNB-NIRSpec-IFU.ipynb`
 - `notebooks/NIRSPEC/MOS/JWPipeNB-NIRSpec-MOS.ipynb`
 
