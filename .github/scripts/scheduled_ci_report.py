@@ -85,7 +85,7 @@ def get_notebook_results(repo, run_id):
     """
     results = {}
     url = f"{API_BASE}/repos/{repo}/actions/runs/{run_id}/jobs"
-    params = {"per_page": 100, "filter": "all"}
+    params = {"per_page": 50, "filter": "all"}
 
     while url:
         data, headers = gh_get(url, params=params)
