@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:24:47Z",
+  "generated_at": "2026-12-08T15:28:32Z",
   "workflow_name": "Notebook CI - Scheduled",
   "repositories": [
     {
@@ -58,16 +58,16 @@
         "created_at": "2026-11-29T02:17:23Z"
       },
       "summary": {
-        "fail_latest": 9,
-        "pass_latest": 86,
+        "fail_latest": 8,
+        "pass_latest": 87,
         "total_latest": 95,
         "fail_previous": 7,
         "pass_previous": 88,
         "total_previous": 95,
-        "new_failures": 2,
+        "new_failures": 1,
         "resolved_failures": 0,
         "consistent_failures": 7,
-        "consistent_successes": 86
+        "consistent_successes": 87
       },
       "recent_notebooks_60d": [
         {
@@ -80,7 +80,6 @@
       ],
       "details": {
         "new_failures": [
-          "execute-all / process-notebooks (notebooks/PanSTARRS/PS1_20_query_tutorials/PS1_20q_spatial_binning/PS1_20q_spa...",
           "notebooks/HSC/HSCV3_SMC_API/hscv3_smc_api.ipynb"
         ],
         "resolved_failures": [],
@@ -112,6 +111,7 @@
           "execute-all / process-notebooks (notebooks/MCCM/FIMS-SPEAR/hyperspectral_healpix_maps/hyperspectral_healpix_map...",
           "execute-all / process-notebooks (notebooks/PanSTARRS/PS1_20_query_tutorials/PS1_20q_filtering_tutorial/PS1_20q_...",
           "execute-all / process-notebooks (notebooks/PanSTARRS/PS1_20_query_tutorials/PS1_20q_query_cutouts_tutorial/PS1_...",
+          "execute-all / process-notebooks (notebooks/PanSTARRS/PS1_20_query_tutorials/PS1_20q_spatial_binning/PS1_20q_spa...",
           "execute-all / process-notebooks (notebooks/Roman/Catalog_Access_Data_Quality_Cuts/catalog_access_data_quality_c...",
           "execute-all / process-notebooks (notebooks/TESS/removing_scattered_light_using_regression/removing_scattered_li...",
           "execute-all / process-notebooks (notebooks/interactive_data_exploration/how_to/browse_roman_observations/browse...",
@@ -285,23 +285,21 @@
         "created_at": "2026-11-29T02:15:01Z"
       },
       "summary": {
-        "fail_latest": 11,
-        "pass_latest": 66,
+        "fail_latest": 9,
+        "pass_latest": 68,
         "total_latest": 77,
         "fail_previous": 11,
         "pass_previous": 66,
         "total_previous": 77,
-        "new_failures": 3,
+        "new_failures": 1,
         "resolved_failures": 3,
         "consistent_failures": 8,
-        "consistent_successes": 63
+        "consistent_successes": 65
       },
       "recent_notebooks_60d": [],
       "details": {
         "new_failures": [
-          "notebooks/COS/SplitTag/SplitTag.ipynb",
-          "notebooks/STIS/drizpac_notebook/STIS_DrizzlePac_Tutorial.ipynb",
-          "notebooks/STIS/time_tag/time_tag.ipynb"
+          "notebooks/COS/SplitTag/SplitTag.ipynb"
         ],
         "resolved_failures": [
           "execute-all / process-notebooks (notebooks/WFC3/ir_scattered_light_calwf3_corrections/Correcting_for_Scattered_...",
@@ -365,10 +363,12 @@
           "notebooks/STIS/CoronagraphyViz/STIS_Coronagraphy_Visualization_v2.ipynb",
           "notebooks/STIS/cross-correlation/cross-correlation.ipynb",
           "notebooks/STIS/custom_ccd_darks/custom_ccd_darks.ipynb",
+          "notebooks/STIS/drizpac_notebook/STIS_DrizzlePac_Tutorial.ipynb",
           "notebooks/STIS/e1_notebook/wavecal-cross-corr.ipynb",
           "notebooks/STIS/extraction/1D_Extraction.ipynb",
           "notebooks/STIS/low_count_uncertainties/Low_Count_Uncertainties.ipynb",
           "notebooks/STIS/target_acquisition/target_acquisition.ipynb",
+          "notebooks/STIS/time_tag/time_tag.ipynb",
           "notebooks/STIS/view_data/view_data.ipynb",
           "notebooks/WFC3/calwf3_recalibration/calwf3_recal_tvb.ipynb",
           "notebooks/WFC3/calwf3_v1.0_cte/calwf3_with_v1.0_PCTE.ipynb",
