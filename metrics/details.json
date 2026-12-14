@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:05:55Z",
+  "generated_at": "2026-12-14T18:26:33Z",
   "workflow_name": "Notebook CI - Scheduled",
   "repositories": [
     {
@@ -58,16 +58,16 @@
         "created_at": "2026-12-06T02:17:03Z"
       },
       "summary": {
-        "fail_latest": 11,
-        "pass_latest": 90,
+        "fail_latest": 10,
+        "pass_latest": 91,
         "total_latest": 101,
         "fail_previous": 8,
         "pass_previous": 87,
         "total_previous": 95,
-        "new_failures": 2,
+        "new_failures": 1,
         "resolved_failures": 0,
         "consistent_failures": 8,
-        "consistent_successes": 85
+        "consistent_successes": 86
       },
       "recent_notebooks_60d": [
         {
@@ -108,7 +108,6 @@
       ],
       "details": {
         "new_failures": [
-          "execute-all / process-notebooks (notebooks/PanSTARRS/PS1_20_query_tutorials/PS1_20q_spatial_binning/PS1_20q_spa...",
           "notebooks/multi_mission/beginner_zcut/beginner_zcut.ipynb"
         ],
         "resolved_failures": [],
@@ -141,6 +140,7 @@
           "execute-all / process-notebooks (notebooks/MCCM/FIMS-SPEAR/hyperspectral_healpix_maps/hyperspectral_healpix_map...",
           "execute-all / process-notebooks (notebooks/PanSTARRS/PS1_20_query_tutorials/PS1_20q_filtering_tutorial/PS1_20q_...",
           "execute-all / process-notebooks (notebooks/PanSTARRS/PS1_20_query_tutorials/PS1_20q_query_cutouts_tutorial/PS1_...",
+          "execute-all / process-notebooks (notebooks/PanSTARRS/PS1_20_query_tutorials/PS1_20q_spatial_binning/PS1_20q_spa...",
           "execute-all / process-notebooks (notebooks/Roman/Catalog_Access_Data_Quality_Cuts/catalog_access_data_quality_c...",
           "execute-all / process-notebooks (notebooks/TESS/removing_scattered_light_using_regression/removing_scattered_li...",
           "execute-all / process-notebooks (notebooks/interactive_data_exploration/how_to/browse_roman_observations/browse...",
@@ -242,35 +242,34 @@
     {
       "repo": "spacetelescope/jdat_notebooks",
       "latest_run": {
-        "number": 58,
-        "url": "https://github.com/spacetelescope/jdat_notebooks/actions/runs/49055467794",
-        "created_at": "2026-12-13T02:16:23Z"
-      },
-      "previous_run": {
         "number": 57,
         "url": "https://github.com/spacetelescope/jdat_notebooks/actions/runs/47597069674",
         "created_at": "2026-12-06T02:13:08Z"
       },
+      "previous_run": {
+        "number": 56,
+        "url": "https://github.com/spacetelescope/jdat_notebooks/actions/runs/46214792528",
+        "created_at": "2026-11-29T02:13:36Z"
+      },
       "summary": {
-        "fail_latest": 9,
-        "pass_latest": 39,
+        "fail_latest": 6,
+        "pass_latest": 42,
         "total_latest": 48,
-        "fail_previous": 6,
-        "pass_previous": 42,
+        "fail_previous": 8,
+        "pass_previous": 40,
         "total_previous": 48,
-        "new_failures": 3,
-        "resolved_failures": 0,
+        "new_failures": 0,
+        "resolved_failures": 2,
         "consistent_failures": 6,
-        "consistent_successes": 39
+        "consistent_successes": 40
       },
       "recent_notebooks_60d": [],
       "details": {
-        "new_failures": [
-          "execute-all / process-notebooks (notebooks/NIRCam/NIRCam_WFSS_Box_extraction/BoxExtraction_using_Grismconf_CRDS...",
-          "execute-all / process-notebooks (notebooks/NIRCam/NIRCam_WFSS_simulating_spectra/Simulating_WFSS_spectra_CRDS.i...",
-          "notebooks/NIRCam/NIRCam_claw_detection/nircam_claw_detection.ipynb"
+        "new_failures": [],
+        "resolved_failures": [
+          "execute-all / process-notebooks (notebooks/cross_instrument/update_pure_parallel_wcs/NIRISS_correct_pure_parall...",
+          "notebooks/jdaviz_demo/notebooks/Imviz.ipynb"
         ],
-        "resolved_failures": [],
         "consistent_failures": [
           "notebooks/MIRI/psf_photometry/miri_photutils.ipynb",
           "notebooks/MIRI/psf_photometry/miri_spacephot.ipynb",
@@ -281,16 +280,18 @@
         ],
         "consistent_successes": [
           "execute-all / process-notebooks (notebooks/NIRCam/NIRCam_PSF-matched_photometry/NIRCam_PSF_matched_multiband_ph...",
+          "execute-all / process-notebooks (notebooks/NIRCam/NIRCam_WFSS_Box_extraction/BoxExtraction_using_Grismconf_CRDS...",
+          "execute-all / process-notebooks (notebooks/NIRCam/NIRCam_WFSS_simulating_spectra/Simulating_WFSS_spectra_CRDS.i...",
           "execute-all / process-notebooks (notebooks/NIRISS/NIRISS_WFSS_postpipeline/01_Combine_and_normalize_1D_spectra....",
           "execute-all / process-notebooks (notebooks/NIRISS/NIRISS_WFSS_postpipeline/03_Spatially_resolved_emission_line_...",
           "execute-all / process-notebooks (notebooks/NIRSpec/extract_fixedslit_from_mos_ifu/extract_fixedslit_from_mos_if...",
           "execute-all / process-notebooks (notebooks/NIRSpec/transit_spectroscopy_notebook/Exoplanet_Transmission_Spectra...",
           "execute-all / process-notebooks (notebooks/cross_instrument/background_estimation_imaging/Imaging_Sky_Backgroun...",
           "execute-all / process-notebooks (notebooks/cross_instrument/specviz_notebookGUI_interaction/specviz_notebook_gu...",
-          "execute-all / process-notebooks (notebooks/cross_instrument/update_pure_parallel_wcs/NIRISS_correct_pure_parall...",
           "notebooks/MIRI/MIRI_IFU_YSOs_in_the_LMC/isha_nayak_ysos_in_the_lmc.ipynb",
           "notebooks/MIRI/MIRI_LRS_spectral_extraction/miri_lrs_advanced_extraction.ipynb",
           "notebooks/MIRI/MRS_Mstar_analysis/JWST_Mstar_dataAnalysis_analysis.ipynb",
+          "notebooks/NIRCam/NIRCam_claw_detection/nircam_claw_detection.ipynb",
           "notebooks/NIRCam/NIRCam_photometry/NIRCam_multiband_photometry.ipynb",
           "notebooks/NIRCam/NIRCam_wisp_subtraction/nircam_wisp_subtraction.ipynb",
           "notebooks/NIRCam/aperture_photometry/NIRCam_Aperture_Photometry_Example.ipynb",
@@ -316,7 +317,6 @@
           "notebooks/cross_instrument/stpsf_examples/stpsf_examples.ipynb",
           "notebooks/example_notebook/example_notebook.ipynb",
           "notebooks/jdaviz_demo/notebooks/Cubeviz.ipynb",
-          "notebooks/jdaviz_demo/notebooks/Imviz.ipynb",
           "notebooks/jdaviz_demo/notebooks/Specviz_Specviz2d.ipynb",
           "notebooks/jdaviz_demo/notebooks/specreduce_extraction.ipynb"
         ],
@@ -338,23 +338,21 @@
         "created_at": "2026-12-06T02:14:46Z"
       },
       "summary": {
-        "fail_latest": 12,
-        "pass_latest": 65,
+        "fail_latest": 10,
+        "pass_latest": 67,
         "total_latest": 77,
         "fail_previous": 9,
         "pass_previous": 68,
         "total_previous": 77,
-        "new_failures": 3,
+        "new_failures": 1,
         "resolved_failures": 0,
         "consistent_failures": 9,
-        "consistent_successes": 65
+        "consistent_successes": 67
       },
       "recent_notebooks_60d": [],
       "details": {
         "new_failures": [
-          "notebooks/DrizzlePac/drizzle_wfpc2/drizzle_wfpc2.ipynb",
-          "notebooks/STIS/cross-correlation/cross-correlation.ipynb",
-          "notebooks/STIS/drizpac_notebook/STIS_DrizzlePac_Tutorial.ipynb"
+          "notebooks/DrizzlePac/drizzle_wfpc2/drizzle_wfpc2.ipynb"
         ],
         "resolved_failures": [],
         "consistent_failures": [
@@ -414,7 +412,9 @@
           "notebooks/NICMOS/nicmos_unit_conversion/nicmos_unit_conversion.ipynb",
           "notebooks/STIS/CoronagraphyViz/STIS_Coronagraphy_Visualization_v2.ipynb",
           "notebooks/STIS/calstis/calstis_2d_ccd.ipynb",
+          "notebooks/STIS/cross-correlation/cross-correlation.ipynb",
           "notebooks/STIS/custom_ccd_darks/custom_ccd_darks.ipynb",
+          "notebooks/STIS/drizpac_notebook/STIS_DrizzlePac_Tutorial.ipynb",
           "notebooks/STIS/e1_notebook/wavecal-cross-corr.ipynb",
           "notebooks/STIS/extraction/1D_Extraction.ipynb",
           "notebooks/STIS/low_count_uncertainties/Low_Count_Uncertainties.ipynb",
@@ -453,16 +453,16 @@
         "created_at": "2026-12-06T02:13:06Z"
       },
       "summary": {
-        "fail_latest": 4,
-        "pass_latest": 34,
+        "fail_latest": 0,
+        "pass_latest": 38,
         "total_latest": 38,
         "fail_previous": 2,
         "pass_previous": 36,
         "total_previous": 38,
-        "new_failures": 3,
-        "resolved_failures": 1,
-        "consistent_failures": 1,
-        "consistent_successes": 33
+        "new_failures": 0,
+        "resolved_failures": 2,
+        "consistent_failures": 0,
+        "consistent_successes": 36
       },
       "recent_notebooks_60d": [
         {
@@ -474,17 +474,12 @@
         }
       ],
       "details": {
-        "new_failures": [
-          "notebooks/crds_reference_files/photom_reffile.ipynb",
-          "notebooks/measuring_galaxy_shapes/measuring_galaxy_shapes.ipynb",
-          "notebooks/stpsf/stpsf.ipynb"
-        ],
+        "new_failures": [],
         "resolved_failures": [
+          "notebooks/crds_reference_files/psf_reffile.ipynb",
           "notebooks/ground_test_analysis/wfi_tvac_brightstar.ipynb"
         ],
-        "consistent_failures": [
-          "notebooks/crds_reference_files/psf_reffile.ipynb"
-        ],
+        "consistent_failures": [],
         "consistent_successes": [
           "notebooks/aperture_photometry/aperture_photometry.ipynb",
           "notebooks/background_visualization_tool/RBVT.ipynb",
@@ -498,6 +493,7 @@
           "notebooks/crds_reference_files/flat_reffile.ipynb",
           "notebooks/crds_reference_files/gain_reffile.ipynb",
           "notebooks/crds_reference_files/linearity_reffile.ipynb",
+          "notebooks/crds_reference_files/photom_reffile.ipynb",
           "notebooks/crds_reference_files/readnoise_reffile.ipynb",
           "notebooks/crds_reference_files/reference_pixel_reffile.ipynb",
           "notebooks/crds_reference_files/saturation_reffile.ipynb",
@@ -508,12 +504,14 @@
           "notebooks/footprint_visualization/footprint_visualization.ipynb",
           "notebooks/grism_spectral_extraction/grism_spectral_extraction.ipynb",
           "notebooks/guiding_diagnostics_dashboard/guiding_diagnostics_dashboard.ipynb",
+          "notebooks/measuring_galaxy_shapes/measuring_galaxy_shapes.ipynb",
           "notebooks/mosaic_pipeline/mosaic_pipeline.ipynb",
           "notebooks/pandeia/pandeia.ipynb",
           "notebooks/rist/rist.ipynb",
           "notebooks/roman_cutouts/roman_cutouts.ipynb",
           "notebooks/romanisim/romanisim.ipynb",
           "notebooks/stips/stips.ipynb",
+          "notebooks/stpsf/stpsf.ipynb",
           "notebooks/synphot/synphot.ipynb",
           "notebooks/target_visibility_tool/roman_target_visibility_tool.ipynb",
           "notebooks/time_domain_analysis/time_domain_analysis.ipynb",
@@ -539,7 +537,7 @@
       },
       "summary": {
         "fail_latest": 1,
-        "pass_latest": 16,
+        "pass_latest": 17,
         "total_latest": 18,
         "fail_previous": 0,
         "pass_previous": 18,
@@ -547,12 +545,12 @@
         "new_failures": 1,
         "resolved_failures": 0,
         "consistent_failures": 0,
-        "consistent_successes": 16
+        "consistent_successes": 17
       },
       "recent_notebooks_60d": [],
       "details": {
         "new_failures": [
-          "notebooks/NIRSPEC/BOTS/JWPipeNB-NIRSpec-BOTS.ipynb"
+          "notebooks/NIRCAM/Imaging/JWPipeNB-nircam-imaging.ipynb"
         ],
         "resolved_failures": [],
         "consistent_failures": [],
@@ -570,17 +568,12 @@
           "notebooks/NIRISS/Imaging/JWPipeNB-niriss-imaging.ipynb",
           "notebooks/NIRISS/SOSS/JWPipeNB-niriss-soss.ipynb",
           "notebooks/NIRISS/WFSS/JWPipeNB-niriss-wfss.ipynb",
+          "notebooks/NIRSPEC/BOTS/JWPipeNB-NIRSpec-BOTS.ipynb",
           "notebooks/NIRSPEC/FSlit/JWPipeNB-NIRSpec-FS.ipynb",
           "notebooks/NIRSPEC/IFU/JWPipeNB-NIRSpec-IFU.ipynb",
           "notebooks/NIRSPEC/MOS/JWPipeNB-NIRSpec-MOS.ipynb"
         ],
-        "changed_other": [
-          {
-            "notebook": "notebooks/NIRCAM/Imaging/JWPipeNB-nircam-imaging.ipynb",
-            "previous": "success",
-            "current": "cancelled"
-          }
-        ],
+        "changed_other": [],
         "only_in_latest": [],
         "only_in_previous": []
       }
