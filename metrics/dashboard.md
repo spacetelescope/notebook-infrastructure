@@ -1,6 +1,6 @@
 # Notebook CI Dashboard
 
-_Generated 2026-12-14 18:26 UTC_
+_Generated 2026-12-21 04:05 UTC_
 
 Workflow tracked: `Notebook CI - Scheduled`
 
@@ -8,12 +8,12 @@ Workflow tracked: `Notebook CI - Scheduled`
 
 | Repository | Latest Failures | New Failures | Resolved | Consistent Failures | Latest Run |
 |---|---:|---:|---:|---:|---|
-| `spacetelescope/hellouniverse` | 1 | 0 | 0 | 1 | [#45](https://github.com/spacetelescope/hellouniverse/actions/runs/47596938175) |
-| `spacetelescope/hst_notebooks` | 10 | 1 | 0 | 9 | [#60](https://github.com/spacetelescope/hst_notebooks/actions/runs/49055541050) |
-| `spacetelescope/jdat_notebooks` | 6 | 0 | 2 | 6 | [#57](https://github.com/spacetelescope/jdat_notebooks/actions/runs/47597069674) |
-| `spacetelescope/jwst-pipeline-notebooks` | 1 | 1 | 0 | 0 | [#47](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/49055667808) |
-| `spacetelescope/mast_notebooks` | 10 | 1 | 0 | 8 | [#67](https://github.com/spacetelescope/mast_notebooks/actions/runs/49055810428) |
-| `spacetelescope/roman_notebooks` | 0 | 0 | 2 | 0 | [#56](https://github.com/spacetelescope/roman_notebooks/actions/runs/49055452457) |
+| `spacetelescope/hellouniverse` | 1 | 0 | 0 | 1 | [#46](https://github.com/spacetelescope/hellouniverse/actions/runs/50568713723) |
+| `spacetelescope/hst_notebooks` | 17 | 8 | 1 | 9 | [#61](https://github.com/spacetelescope/hst_notebooks/actions/runs/50569008922) |
+| `spacetelescope/jdat_notebooks` | 9 | 2 | 0 | 7 | [#59](https://github.com/spacetelescope/jdat_notebooks/actions/runs/50568896088) |
+| `spacetelescope/jwst-pipeline-notebooks` | 7 | 7 | 0 | 0 | [#48](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/50569044308) |
+| `spacetelescope/mast_notebooks` | 24 | 15 | 1 | 9 | [#68](https://github.com/spacetelescope/mast_notebooks/actions/runs/50569176541) |
+| `spacetelescope/roman_notebooks` | 0 | 0 | 0 | 0 | [#57](https://github.com/spacetelescope/roman_notebooks/actions/runs/50568899597) |
 
 ## Latest Failure Count by Repository
 
@@ -21,20 +21,20 @@ Workflow tracked: `Notebook CI - Scheduled`
 xychart-beta
     title "Latest failure count by repository"
     x-axis ["hellouniverse", "hst_notebooks", "jdat_notebooks", "jwst-pipeline-notebooks", "mast_notebooks", "roman_notebooks"]
-    y-axis "Failures" 0 --> 11
-    bar [1, 10, 6, 1, 10, 0]
+    y-axis "Failures" 0 --> 25
+    bar [1, 17, 9, 7, 24, 0]
 ```
 
 ## Rolling Trend Table
 
-| Repository | 2026-01-04 | 2026-01-11 | 2026-01-18 | 2026-01-25 | 2026-02-01 | 2026-02-08 | 2026-02-15 | 2026-02-22 | 2026-03-01 | 2026-03-08 | 2026-03-15 | 2026-03-22 | 2026-03-29 | 2026-04-05 | 2026-04-12 | 2026-04-19 | 2026-05-31 | 2026-06-07 | 2026-06-14 | 2026-06-21 | 2026-06-28 | 2026-07-05 | 2026-07-12 | 2026-07-19 | 2026-07-26 | 2026-08-02 | 2026-08-09 | 2026-08-16 | 2026-08-23 | 2026-08-30 | 2026-09-06 | 2026-09-13 | 2026-09-20 | 2026-09-27 | 2026-10-04 | 2026-10-11 | 2026-10-18 | 2026-10-25 | 2026-11-01 | 2026-11-08 | 2026-11-15 | 2026-11-22 | 2026-11-29 | 2026-12-06 | 2026-12-13 |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| `spacetelescope/hellouniverse` | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 1 |  |
-| `spacetelescope/hst_notebooks` |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 5 | 5 | 4 | 4 | 5 | 4 | 4 | 4 | 4 | 4 | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 6 | 6 |  | 6 | 6 | 6 |  | 57 |  | 9 | 10 |
-| `spacetelescope/jdat_notebooks` |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 4 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 4 | 4 | 1 | 1 | 5 |  | 4 | 3 | 4 | 28 | 8 | 6 | 9 |
-| `spacetelescope/jwst-pipeline-notebooks` |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 16 | 0 | 0 | 1 |
-| `spacetelescope/mast_notebooks` |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 4 | 4 | 3 | 3 | 4 | 3 | 4 | 6 | 5 | 4 | 6 | 7 | 9 | 8 | 8 | 10 | 7 | 6 | 5 | 8 |  | 16 |  | 45 | 7 | 8 | 10 |
-| `spacetelescope/roman_notebooks` |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2 | 2 | 2 | 2 | 3 | 6 | 0 | 0 | 0 | 0 | 2 | 2 | 2 | 2 | 2 | 3 | 5 | 5 | 8 |  | 6 | 4 | 3 | 2 | 2 | 0 |
+| Repository | 2026-01-11 | 2026-01-18 | 2026-01-25 | 2026-02-01 | 2026-02-08 | 2026-02-15 | 2026-02-22 | 2026-03-01 | 2026-03-08 | 2026-03-15 | 2026-03-22 | 2026-03-29 | 2026-04-05 | 2026-04-12 | 2026-04-19 | 2026-06-07 | 2026-06-14 | 2026-06-21 | 2026-06-28 | 2026-07-05 | 2026-07-12 | 2026-07-19 | 2026-07-26 | 2026-08-02 | 2026-08-09 | 2026-08-16 | 2026-08-23 | 2026-08-30 | 2026-09-06 | 2026-09-13 | 2026-09-20 | 2026-09-27 | 2026-10-04 | 2026-10-11 | 2026-10-18 | 2026-10-25 | 2026-11-01 | 2026-11-08 | 2026-11-15 | 2026-11-22 | 2026-11-29 | 2026-12-06 | 2026-12-13 | 2026-12-20 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| `spacetelescope/hellouniverse` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 1 |  | 1 |
+| `spacetelescope/hst_notebooks` |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 5 | 4 | 4 | 5 | 4 | 4 | 4 | 4 | 4 | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 6 | 6 |  | 6 | 6 | 6 |  | 57 |  | 9 | 10 | 17 |
+| `spacetelescope/jdat_notebooks` |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 4 |  | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 4 | 4 | 1 | 1 | 5 |  | 4 | 3 | 4 | 28 | 8 | 6 | 9 | 9 |
+| `spacetelescope/jwst-pipeline-notebooks` |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 16 | 0 | 0 | 1 | 7 |
+| `spacetelescope/mast_notebooks` |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 4 | 3 | 3 | 4 | 3 | 4 | 6 | 5 | 4 | 6 | 7 | 9 | 8 | 8 | 10 | 7 | 6 | 5 | 8 |  | 16 |  | 45 | 7 | 8 | 10 | 24 |
+| `spacetelescope/roman_notebooks` |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2 | 2 | 2 | 3 | 6 | 0 | 0 | 0 | 0 | 2 | 2 | 2 | 2 | 2 | 3 | 5 | 5 | 8 |  | 6 | 4 | 3 | 2 | 2 | 0 | 0 |
 
 ## Per-Repository Trends
 
@@ -43,14 +43,13 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "hellouniverse failure trend"
-    x-axis ["2026-01-04", "2026-01-11", "2026-01-18", "2026-01-25", "2026-02-01", "2026-02-08", "2026-02-15", "2026-02-22", "2026-03-01", "2026-03-08", "2026-03-15", "2026-03-22", "2026-03-29", "2026-04-05", "2026-04-12", "2026-04-19", "2026-10-04", "2026-10-11", "2026-10-18", "2026-10-25", "2026-11-01", "2026-11-08", "2026-11-15", "2026-11-22", "2026-11-29", "2026-12-06"]
+    x-axis ["2026-01-11", "2026-01-18", "2026-01-25", "2026-02-01", "2026-02-08", "2026-02-15", "2026-02-22", "2026-03-01", "2026-03-08", "2026-03-15", "2026-03-22", "2026-03-29", "2026-04-05", "2026-04-12", "2026-04-19", "2026-10-04", "2026-10-11", "2026-10-18", "2026-10-25", "2026-11-01", "2026-11-08", "2026-11-15", "2026-11-22", "2026-11-29", "2026-12-06", "2026-12-20"]
     y-axis "Failures" 0 --> 5
-    line [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
+    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1]
 ```
 
 | Date | Failures | New | Resolved | Consistent | Latest Run |
 |---|---:|---:|---:|---:|---|
-| 2026-01-04 | 1 | 0 | 0 | 1 | [#20](https://github.com/spacetelescope/hellouniverse/actions/runs/20686579604) |
 | 2026-01-11 | 0 | 0 | 1 | 0 | [#21](https://github.com/spacetelescope/hellouniverse/actions/runs/20888369200) |
 | 2026-01-18 | 0 | 0 | 0 | 0 | [#22](https://github.com/spacetelescope/hellouniverse/actions/runs/21104850872) |
 | 2026-01-25 | 0 | 0 | 0 | 0 | [#23](https://github.com/spacetelescope/hellouniverse/actions/runs/21325789231) |
@@ -76,20 +75,20 @@ xychart-beta
 | 2026-11-22 | 1 | 0 | 0 | 1 | [#43](https://github.com/spacetelescope/hellouniverse/actions/runs/44974934689) |
 | 2026-11-29 | 1 | 0 | 0 | 1 | [#44](https://github.com/spacetelescope/hellouniverse/actions/runs/46214645127) |
 | 2026-12-06 | 1 | 0 | 0 | 1 | [#45](https://github.com/spacetelescope/hellouniverse/actions/runs/47596938175) |
+| 2026-12-20 | 1 | 0 | 0 | 1 | [#46](https://github.com/spacetelescope/hellouniverse/actions/runs/50568713723) |
 
 ### `spacetelescope/hst_notebooks`
 
 ```mermaid
 xychart-beta
     title "hst_notebooks failure trend"
-    x-axis ["2026-05-31", "2026-06-07", "2026-06-14", "2026-06-21", "2026-06-28", "2026-07-05", "2026-07-12", "2026-07-19", "2026-07-26", "2026-08-02", "2026-08-09", "2026-08-16", "2026-08-23", "2026-08-30", "2026-09-06", "2026-09-13", "2026-09-20", "2026-09-27", "2026-10-04", "2026-10-11", "2026-10-25", "2026-11-01", "2026-11-08", "2026-11-22", "2026-12-06", "2026-12-13"]
+    x-axis ["2026-06-07", "2026-06-14", "2026-06-21", "2026-06-28", "2026-07-05", "2026-07-12", "2026-07-19", "2026-07-26", "2026-08-02", "2026-08-09", "2026-08-16", "2026-08-23", "2026-08-30", "2026-09-06", "2026-09-13", "2026-09-20", "2026-09-27", "2026-10-04", "2026-10-11", "2026-10-25", "2026-11-01", "2026-11-08", "2026-11-22", "2026-12-06", "2026-12-13", "2026-12-20"]
     y-axis "Failures" 0 --> 58
-    line [5, 5, 4, 4, 5, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 57, 9, 10]
+    line [5, 4, 4, 5, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 57, 9, 10, 17]
 ```
 
 | Date | Failures | New | Resolved | Consistent | Latest Run |
 |---|---:|---:|---:|---:|---|
-| 2026-05-31 | 5 | 0 | 0 | 5 | [#32](https://github.com/spacetelescope/hst_notebooks/actions/runs/26701967578) |
 | 2026-06-07 | 5 | 1 | 1 | 4 | [#33](https://github.com/spacetelescope/hst_notebooks/actions/runs/27081333893) |
 | 2026-06-14 | 4 | 0 | 1 | 4 | [#34](https://github.com/spacetelescope/hst_notebooks/actions/runs/27486943195) |
 | 2026-06-21 | 4 | 1 | 1 | 3 | [#35](https://github.com/spacetelescope/hst_notebooks/actions/runs/27892030218) |
@@ -115,20 +114,20 @@ xychart-beta
 | 2026-11-22 | 57 | 52 | 0 | 5 | [#57](https://github.com/spacetelescope/hst_notebooks/actions/runs/44975188870) |
 | 2026-12-06 | 9 | 1 | 3 | 8 | [#59](https://github.com/spacetelescope/hst_notebooks/actions/runs/47597209212) |
 | 2026-12-13 | 10 | 1 | 0 | 9 | [#60](https://github.com/spacetelescope/hst_notebooks/actions/runs/49055541050) |
+| 2026-12-20 | 17 | 8 | 1 | 9 | [#61](https://github.com/spacetelescope/hst_notebooks/actions/runs/50569008922) |
 
 ### `spacetelescope/jdat_notebooks`
 
 ```mermaid
 xychart-beta
     title "jdat_notebooks failure trend"
-    x-axis ["2026-07-05", "2026-06-28", "2026-07-12", "2026-07-19", "2026-07-26", "2026-08-02", "2026-08-09", "2026-08-16", "2026-08-23", "2026-08-30", "2026-09-06", "2026-09-13", "2026-09-20", "2026-09-27", "2026-06-28", "2026-10-04", "2026-10-11", "2026-10-18", "2026-11-01", "2026-11-08", "2026-11-15", "2026-11-22", "2026-11-29", "2026-12-06", "2026-12-13", "2026-12-06"]
+    x-axis ["2026-06-28", "2026-07-12", "2026-07-19", "2026-07-26", "2026-08-02", "2026-08-09", "2026-08-16", "2026-08-23", "2026-08-30", "2026-09-06", "2026-09-13", "2026-09-20", "2026-09-27", "2026-06-28", "2026-10-04", "2026-10-11", "2026-10-18", "2026-11-01", "2026-11-08", "2026-11-15", "2026-11-22", "2026-11-29", "2026-12-06", "2026-12-13", "2026-12-06", "2026-12-20"]
     y-axis "Failures" 0 --> 29
-    line [7, 4, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 4, 4, 4, 1, 1, 5, 4, 3, 4, 28, 8, 6, 9, 6]
+    line [4, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 4, 4, 4, 1, 1, 5, 4, 3, 4, 28, 8, 6, 9, 6, 9]
 ```
 
 | Date | Failures | New | Resolved | Consistent | Latest Run |
 |---|---:|---:|---:|---:|---|
-| 2026-07-05 | 7 | 3 | 0 | 4 | [#35](https://github.com/spacetelescope/jdat_notebooks/actions/runs/28727879256) |
 | 2026-06-28 | 4 | 0 | 0 | 4 | [#34](https://github.com/spacetelescope/jdat_notebooks/actions/runs/28309818810) |
 | 2026-07-12 | 7 | 0 | 0 | 7 | [#36](https://github.com/spacetelescope/jdat_notebooks/actions/runs/29177817203) |
 | 2026-07-19 | 7 | 0 | 0 | 7 | [#37](https://github.com/spacetelescope/jdat_notebooks/actions/runs/29671299968) |
@@ -154,20 +153,20 @@ xychart-beta
 | 2026-12-06 | 6 | 0 | 2 | 6 | [#57](https://github.com/spacetelescope/jdat_notebooks/actions/runs/47597069674) |
 | 2026-12-13 | 9 | 3 | 0 | 6 | [#58](https://github.com/spacetelescope/jdat_notebooks/actions/runs/49055467794) |
 | 2026-12-06 | 6 | 0 | 2 | 6 | [#57](https://github.com/spacetelescope/jdat_notebooks/actions/runs/47597069674) |
+| 2026-12-20 | 9 | 2 | 0 | 7 | [#59](https://github.com/spacetelescope/jdat_notebooks/actions/runs/50568896088) |
 
 ### `spacetelescope/jwst-pipeline-notebooks`
 
 ```mermaid
 xychart-beta
     title "jwst-pipeline-notebooks failure trend"
-    x-axis ["2026-06-21", "2026-06-28", "2026-07-05", "2026-07-12", "2026-07-19", "2026-07-26", "2026-08-02", "2026-08-09", "2026-08-16", "2026-08-23", "2026-08-30", "2026-09-06", "2026-09-13", "2026-09-20", "2026-09-27", "2026-10-04", "2026-10-11", "2026-10-18", "2026-10-25", "2026-11-01", "2026-11-08", "2026-11-15", "2026-11-22", "2026-11-29", "2026-12-06", "2026-12-13"]
+    x-axis ["2026-06-28", "2026-07-05", "2026-07-12", "2026-07-19", "2026-07-26", "2026-08-02", "2026-08-09", "2026-08-16", "2026-08-23", "2026-08-30", "2026-09-06", "2026-09-13", "2026-09-20", "2026-09-27", "2026-10-04", "2026-10-11", "2026-10-18", "2026-10-25", "2026-11-01", "2026-11-08", "2026-11-15", "2026-11-22", "2026-11-29", "2026-12-06", "2026-12-13", "2026-12-20"]
     y-axis "Failures" 0 --> 17
-    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 16, 0, 0, 1]
+    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 16, 0, 0, 1, 7]
 ```
 
 | Date | Failures | New | Resolved | Consistent | Latest Run |
 |---|---:|---:|---:|---:|---|
-| 2026-06-21 | 0 | 0 | 0 | 0 | [#22](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/27892067214) |
 | 2026-06-28 | 0 | 0 | 0 | 0 | [#23](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/28309871466) |
 | 2026-07-05 | 0 | 0 | 0 | 0 | [#24](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/28727930274) |
 | 2026-07-12 | 0 | 0 | 0 | 0 | [#25](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/29177865406) |
@@ -193,20 +192,20 @@ xychart-beta
 | 2026-11-29 | 0 | 0 | 0 | 0 | [#45](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/46214957591) |
 | 2026-12-06 | 0 | 0 | 0 | 0 | [#46](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/47597247838) |
 | 2026-12-13 | 1 | 1 | 0 | 0 | [#47](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/49055667808) |
+| 2026-12-20 | 7 | 7 | 0 | 0 | [#48](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/50569044308) |
 
 ### `spacetelescope/mast_notebooks`
 
 ```mermaid
 xychart-beta
     title "mast_notebooks failure trend"
-    x-axis ["2026-06-14", "2026-06-21", "2026-06-28", "2026-07-05", "2026-07-12", "2026-07-19", "2026-07-26", "2026-08-02", "2026-08-09", "2026-08-16", "2026-08-23", "2026-08-30", "2026-09-06", "2026-09-13", "2026-09-20", "2026-09-27", "2026-10-04", "2026-07-26", "2026-10-11", "2026-10-18", "2026-10-25", "2026-11-08", "2026-11-22", "2026-11-29", "2026-12-06", "2026-12-13"]
+    x-axis ["2026-06-21", "2026-06-28", "2026-07-05", "2026-07-12", "2026-07-19", "2026-07-26", "2026-08-02", "2026-08-09", "2026-08-16", "2026-08-23", "2026-08-30", "2026-09-06", "2026-09-13", "2026-09-20", "2026-09-27", "2026-10-04", "2026-07-26", "2026-10-11", "2026-10-18", "2026-10-25", "2026-11-08", "2026-11-22", "2026-11-29", "2026-12-06", "2026-12-13", "2026-12-20"]
     y-axis "Failures" 0 --> 46
-    line [4, 4, 3, 3, 4, 3, 4, 6, 5, 4, 6, 7, 9, 8, 8, 10, 7, 4, 6, 5, 8, 16, 45, 7, 8, 10]
+    line [4, 3, 3, 4, 3, 4, 6, 5, 4, 6, 7, 9, 8, 8, 10, 7, 4, 6, 5, 8, 16, 45, 7, 8, 10, 24]
 ```
 
 | Date | Failures | New | Resolved | Consistent | Latest Run |
 |---|---:|---:|---:|---:|---|
-| 2026-06-14 | 4 | 2 | 0 | 2 | [#40](https://github.com/spacetelescope/mast_notebooks/actions/runs/27486992418) |
 | 2026-06-21 | 4 | 0 | 0 | 4 | [#41](https://github.com/spacetelescope/mast_notebooks/actions/runs/27892094110) |
 | 2026-06-28 | 3 | 0 | 1 | 3 | [#42](https://github.com/spacetelescope/mast_notebooks/actions/runs/28309896030) |
 | 2026-07-05 | 3 | 0 | 0 | 3 | [#43](https://github.com/spacetelescope/mast_notebooks/actions/runs/28727954034) |
@@ -232,20 +231,20 @@ xychart-beta
 | 2026-11-29 | 7 | 0 | 38 | 7 | [#65](https://github.com/spacetelescope/mast_notebooks/actions/runs/46215086419) |
 | 2026-12-06 | 8 | 1 | 0 | 7 | [#66](https://github.com/spacetelescope/mast_notebooks/actions/runs/47597410585) |
 | 2026-12-13 | 10 | 1 | 0 | 8 | [#67](https://github.com/spacetelescope/mast_notebooks/actions/runs/49055810428) |
+| 2026-12-20 | 24 | 15 | 1 | 9 | [#68](https://github.com/spacetelescope/mast_notebooks/actions/runs/50569176541) |
 
 ### `spacetelescope/roman_notebooks`
 
 ```mermaid
 xychart-beta
     title "roman_notebooks failure trend"
-    x-axis ["2026-06-21", "2026-06-28", "2026-07-05", "2026-07-12", "2026-07-19", "2026-07-26", "2026-08-02", "2026-08-09", "2026-08-16", "2026-08-23", "2026-08-30", "2026-09-06", "2026-09-13", "2026-09-20", "2026-09-27", "2026-10-04", "2026-10-11", "2026-10-18", "2026-10-25", "2026-10-18", "2026-11-08", "2026-11-15", "2026-11-22", "2026-11-29", "2026-12-06", "2026-12-13"]
+    x-axis ["2026-06-28", "2026-07-05", "2026-07-12", "2026-07-19", "2026-07-26", "2026-08-02", "2026-08-09", "2026-08-16", "2026-08-23", "2026-08-30", "2026-09-06", "2026-09-13", "2026-09-20", "2026-09-27", "2026-10-04", "2026-10-11", "2026-10-18", "2026-10-25", "2026-10-18", "2026-11-08", "2026-11-15", "2026-11-22", "2026-11-29", "2026-12-06", "2026-12-13", "2026-12-20"]
     y-axis "Failures" 0 --> 9
-    line [2, 2, 2, 2, 3, 6, 0, 0, 0, 0, 2, 2, 2, 2, 2, 3, 5, 5, 8, 5, 6, 4, 3, 2, 2, 0]
+    line [2, 2, 2, 3, 6, 0, 0, 0, 0, 2, 2, 2, 2, 2, 3, 5, 5, 8, 5, 6, 4, 3, 2, 2, 0, 0]
 ```
 
 | Date | Failures | New | Resolved | Consistent | Latest Run |
 |---|---:|---:|---:|---:|---|
-| 2026-06-21 | 2 | 0 | 0 | 2 | [#31](https://github.com/spacetelescope/roman_notebooks/actions/runs/27892003579) |
 | 2026-06-28 | 2 | 0 | 0 | 2 | [#32](https://github.com/spacetelescope/roman_notebooks/actions/runs/28309819176) |
 | 2026-07-05 | 2 | 0 | 0 | 2 | [#33](https://github.com/spacetelescope/roman_notebooks/actions/runs/28727877968) |
 | 2026-07-12 | 2 | 0 | 0 | 2 | [#34](https://github.com/spacetelescope/roman_notebooks/actions/runs/29177816450) |
@@ -271,3 +270,4 @@ xychart-beta
 | 2026-11-29 | 2 | 2 | 3 | 0 | [#54](https://github.com/spacetelescope/roman_notebooks/actions/runs/46214785093) |
 | 2026-12-06 | 2 | 0 | 0 | 2 | [#55](https://github.com/spacetelescope/roman_notebooks/actions/runs/47597067490) |
 | 2026-12-13 | 0 | 0 | 2 | 0 | [#56](https://github.com/spacetelescope/roman_notebooks/actions/runs/49055452457) |
+| 2026-12-20 | 0 | 0 | 0 | 0 | [#57](https://github.com/spacetelescope/roman_notebooks/actions/runs/50568899597) |
