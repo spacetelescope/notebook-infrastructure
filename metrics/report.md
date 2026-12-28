@@ -1,6 +1,6 @@
 # Notebook CI – Latest vs Previous Run Comparison
 
-_Generated 2026-12-28 04:06 UTC_
+_Generated 2026-12-28 20:25 UTC_
 
 Workflow name: `Notebook CI - Scheduled`
 
@@ -9,11 +9,11 @@ Workflow name: `Notebook CI - Scheduled`
 | Repository | Latest Run | Previous Run | New Failures | Resolved | Consistent Failures | Latest Fail Count |
 |---|---|---|---:|---:|---:|---:|
 | `spacetelescope/hellouniverse` | [#47](https://github.com/spacetelescope/hellouniverse/actions/runs/52042460943) | [#46](https://github.com/spacetelescope/hellouniverse/actions/runs/50568713723) | 0 | 0 | 1 | 1 |
-| `spacetelescope/mast_notebooks` | [#69](https://github.com/spacetelescope/mast_notebooks/actions/runs/52043052147) | [#68](https://github.com/spacetelescope/mast_notebooks/actions/runs/50569176541) | 22 | 0 | 14 | 36 |
+| `spacetelescope/mast_notebooks` | [#69](https://github.com/spacetelescope/mast_notebooks/actions/runs/52043052147) | [#68](https://github.com/spacetelescope/mast_notebooks/actions/runs/50569176541) | 8 | 1 | 13 | 21 |
 | `spacetelescope/jdat_notebooks` | [#60](https://github.com/spacetelescope/jdat_notebooks/actions/runs/52042710922) | [#59](https://github.com/spacetelescope/jdat_notebooks/actions/runs/50568896088) | 3 | 0 | 6 | 9 |
-| `spacetelescope/hst_notebooks` | [#62](https://github.com/spacetelescope/hst_notebooks/actions/runs/52042822175) | [#61](https://github.com/spacetelescope/hst_notebooks/actions/runs/50569008922) | 17 | 0 | 9 | 26 |
-| `spacetelescope/roman_notebooks` | [#58](https://github.com/spacetelescope/roman_notebooks/actions/runs/52042704525) | [#57](https://github.com/spacetelescope/roman_notebooks/actions/runs/50568899597) | 3 | 0 | 0 | 3 |
-| `spacetelescope/jwst-pipeline-notebooks` | [#49](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/52042922098) | [#48](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/50569044308) | 10 | 0 | 0 | 10 |
+| `spacetelescope/hst_notebooks` | [#62](https://github.com/spacetelescope/hst_notebooks/actions/runs/52042822175) | [#61](https://github.com/spacetelescope/hst_notebooks/actions/runs/50569008922) | 2 | 0 | 9 | 11 |
+| `spacetelescope/roman_notebooks` | [#58](https://github.com/spacetelescope/roman_notebooks/actions/runs/52042704525) | [#57](https://github.com/spacetelescope/roman_notebooks/actions/runs/50568899597) | 0 | 0 | 0 | 0 |
+| `spacetelescope/jwst-pipeline-notebooks` | [#48](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/50569044308) | [#47](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/49055667808) | 0 | 0 | 0 | 0 |
 
 ## Per-Repository Details
 
@@ -58,43 +58,29 @@ _No resolved failures_
 
 | | Run | Date | Pass | Fail | Total |
 |---|---|---|---|---|---|
-| **Latest** | [#69](https://github.com/spacetelescope/mast_notebooks/actions/runs/52043052147) | 2026-12-27 | 65 | 36 | 101 |
+| **Latest** | [#69](https://github.com/spacetelescope/mast_notebooks/actions/runs/52043052147) | 2026-12-27 | 80 | 21 | 101 |
 | **Previous** | [#68](https://github.com/spacetelescope/mast_notebooks/actions/runs/50569176541) | 2026-12-20 | 87 | 14 | 101 |
 
-- **New failures:** 22
-- **Resolved failures:** 0
-- **Consistent failures:** 14
+- **New failures:** 8
+- **Resolved failures:** 1
+- **Consistent failures:** 13
 
-### 🔴 New Failures (22)
+### 🔴 New Failures (8)
 
-- `execute-all / process-notebooks (notebooks/Kepler/how_to_understand_and_manipulate_the_periodogram_of_an_oscill...`
-- `execute-all / process-notebooks (notebooks/Kepler/instrumental_noise_1_data_gaps_and_quality_flags/instrumental...`
-- `execute-all / process-notebooks (notebooks/Kepler/instrumental_noise_2_spurious_signals_and_time_sampling_effec...`
-- `execute-all / process-notebooks (notebooks/Kepler/lightkurve_analyzing_lc_products/lightkurve_analyzing_lc_prod...`
-- `execute-all / process-notebooks (notebooks/Kepler/lightkurve_analyzing_tpf_products/lightkurve_analyzing_tpf_pr...`
-- `execute-all / process-notebooks (notebooks/PanSTARRS/PS1_20_query_tutorials/PS1_20q_spatial_binning/PS1_20q_spa...`
 - `execute-all / process-notebooks (notebooks/interactive_data_exploration/how_to/overlay_non_roman_source_catalog...`
-- `execute-all / process-notebooks (notebooks/multi_mission/galex_panstarrs_bulk_download/galex_panstarrs_bulk_dow...`
 - `notebooks/HSC/HCV_API/HCV_API_demo.ipynb`
 - `notebooks/HSC/HCV_CASJOBS/HCV_casjobs_demo.ipynb`
 - `notebooks/HSC/HSCV3_API/hscv3_api.ipynb`
 - `notebooks/HSC/HSCV3_SMC_API/hscv3_smc_api.ipynb`
 - `notebooks/HSC/HSCV4_SMC_CASJOBS/hscv4_smc_casjobs.ipynb`
-- `notebooks/JWST/SI_keyword_exoplanet_search/SI_keyword_exoplanet_search.ipynb`
-- `notebooks/JWST/download_by_program_id/download_by_program_id.ipynb`
 - `notebooks/PanSTARRS/PS1_image/PS1_image.ipynb`
-- `notebooks/TESS/beginner_astroquery_dv/beginner_astroquery_dv.ipynb`
-- `notebooks/TESS/interm_tess_prf_retrieve/interm_tess_prf_retrieve.ipynb`
 - `notebooks/interactive_data_exploration/how_to/sync_viewers/sync_viewers.ipynb`
-- `notebooks/multi_mission/cloud_data_access/cloud_data_access.ipynb`
-- `notebooks/multi_mission/large_downloads/large_downloads.ipynb`
-- `notebooks/multi_mission/resolve_objects/resolve_objects.ipynb`
 
-### 🟢 Resolved Failures (0)
+### 🟢 Resolved Failures (1)
 
-_No resolved failures_
+- `notebooks/SDSS/eBOSS_JWST_tutorial/eBOSS_JWST_tutorial.ipynb`
 
-### 🟡 Consistent Failures (14)
+### 🟡 Consistent Failures (13)
 
 - `execute-all / process-notebooks (notebooks/IUE/exploring_UV_extinction_curves/exploring_UV_extinction_curves.ip...`
 - `execute-all / process-notebooks (notebooks/Kepler/lightkurve_custom_aperture_photometry/lightkurve_custom_apert...`
@@ -105,22 +91,26 @@ _No resolved failures_
 - `notebooks/HSC/SWEEPS_HSCV3P1/sweeps_hscv3p1.ipynb`
 - `notebooks/HSC/SWEEPS_HSCV3P1_API/sweeps_hscv3p1_api.ipynb`
 - `notebooks/SDSS/SDSS_SEGUE_spectra/sdss_stellar_spectra.ipynb`
-- `notebooks/SDSS/eBOSS_JWST_tutorial/eBOSS_JWST_tutorial.ipynb`
 - `notebooks/TESS/beginner_tess_tap_search/beginner_tess_tap_search.ipynb`
 - `notebooks/TESS/making_tess_cubes_and_cutouts/making_tess_cubes_and_cutouts.ipynb`
 - `notebooks/multi_mission/beginner_search/beginner_search.ipynb`
 - `notebooks/multi_mission/beginner_zcut/beginner_zcut.ipynb`
 
-### ✅ Consistent Successes (64)
+### ✅ Consistent Successes (78)
 
 <details>
 <summary>Click to expand</summary>
 
 - `execute-all / process-notebooks (notebooks/K2/removing_instrumental_noise_using_pld/removing_instrumental_noise...`
 - `execute-all / process-notebooks (notebooks/Kepler/how_to_estimate_a_stars_mass_and_radius_using_asteroseismolog...`
+- `execute-all / process-notebooks (notebooks/Kepler/how_to_understand_and_manipulate_the_periodogram_of_an_oscill...`
 - `execute-all / process-notebooks (notebooks/Kepler/identifying_transiting_planet_signals/identifying_transiting_...`
+- `execute-all / process-notebooks (notebooks/Kepler/instrumental_noise_1_data_gaps_and_quality_flags/instrumental...`
+- `execute-all / process-notebooks (notebooks/Kepler/instrumental_noise_2_spurious_signals_and_time_sampling_effec...`
 - `execute-all / process-notebooks (notebooks/Kepler/instrumental_noise_3_seasonal_and_detector_effects/instrument...`
 - `execute-all / process-notebooks (notebooks/Kepler/instrumental_noise_4_electronic_noise/instrumental_noise_4_el...`
+- `execute-all / process-notebooks (notebooks/Kepler/lightkurve_analyzing_lc_products/lightkurve_analyzing_lc_prod...`
+- `execute-all / process-notebooks (notebooks/Kepler/lightkurve_analyzing_tpf_products/lightkurve_analyzing_tpf_pr...`
 - `execute-all / process-notebooks (notebooks/Kepler/lightkurve_combining_multiple_quarters/lightkurve_combining_m...`
 - `execute-all / process-notebooks (notebooks/Kepler/lightkurve_interactively_inspecting_TPFs_and_LCs/lightkurve_i...`
 - `execute-all / process-notebooks (notebooks/Kepler/lightkurve_searching_for_data/lightkurve_searching_for_data.i...`
@@ -128,6 +118,7 @@ _No resolved failures_
 - `execute-all / process-notebooks (notebooks/Kepler/visualizing_periodic_signals_using_a_river_plot/visualizing_p...`
 - `execute-all / process-notebooks (notebooks/MCCM/FIMS-SPEAR/hyperspectral_healpix_maps/hyperspectral_healpix_map...`
 - `execute-all / process-notebooks (notebooks/PanSTARRS/PS1_20_query_tutorials/PS1_20q_filtering_tutorial/PS1_20q_...`
+- `execute-all / process-notebooks (notebooks/PanSTARRS/PS1_20_query_tutorials/PS1_20q_spatial_binning/PS1_20q_spa...`
 - `execute-all / process-notebooks (notebooks/Roman/CaSSI_Supplementary_Telemetry_Retrieval/CaSSI_SuppTelem_Retrie...`
 - `execute-all / process-notebooks (notebooks/TESS/removing_scattered_light_using_regression/removing_scattered_li...`
 - `execute-all / process-notebooks (notebooks/interactive_data_exploration/how_to/browse_roman_observations/browse...`
@@ -136,11 +127,14 @@ _No resolved failures_
 - `execute-all / process-notebooks (notebooks/interactive_data_exploration/how_to/organize_widgets/organize_widget...`
 - `execute-all / process-notebooks (notebooks/interactive_data_exploration/how_to/organize_widgets_with_motorcycle...`
 - `execute-all / process-notebooks (notebooks/multi_mission/catalog_access_coordinate_transformation/catalog_acces...`
+- `execute-all / process-notebooks (notebooks/multi_mission/galex_panstarrs_bulk_download/galex_panstarrs_bulk_dow...`
 - `execute-all / process-notebooks (notebooks/multi_mission/historic_quasar_observations/historic_quasar_observati...`
 - `notebooks/GALEX/mis_mosaic/mis_mosaic.ipynb`
 - `notebooks/HSC/HSC_TAP/HSC_TAP.ipynb`
 - `notebooks/JWST/Engineering_Database_Retreival/EDB_Retrieval.ipynb`
 - `notebooks/JWST/MAST_metadata_search/MAST_metadata_search.ipynb`
+- `notebooks/JWST/SI_keyword_exoplanet_search/SI_keyword_exoplanet_search.ipynb`
+- `notebooks/JWST/download_by_program_id/download_by_program_id.ipynb`
 - `notebooks/JWST/duplication_checking/duplication_checking.ipynb`
 - `notebooks/K2/Lightcurve/Lightcurve.ipynb`
 - `notebooks/K2/TPF/TPF.ipynb`
@@ -163,6 +157,7 @@ _No resolved failures_
 - `notebooks/SDSS/SDSS_LEGACY_IMAGING_galaxy_morphology/galaxy_morphology.ipynb`
 - `notebooks/SDSS/eBOSS_HST_hubbles_law/hubbles_law.ipynb`
 - `notebooks/TESS/asteroid_rotation/asteroid_rotation.ipynb`
+- `notebooks/TESS/beginner_astroquery_dv/beginner_astroquery_dv.ipynb`
 - `notebooks/TESS/beginner_how_to_use_dvt/beginner_how_to_use_dvt.ipynb`
 - `notebooks/TESS/beginner_how_to_use_ffi/beginner_how_to_use_ffi.ipynb`
 - `notebooks/TESS/beginner_how_to_use_lc/beginner_how_to_use_lc.ipynb`
@@ -173,11 +168,15 @@ _No resolved failures_
 - `notebooks/TESS/beginner_tour_lc_tp/beginner_tour_lc_tp.ipynb`
 - `notebooks/TESS/interm_gi_query/interm_gi_query.ipynb`
 - `notebooks/TESS/interm_tasoc_lc/interm_tasoc_lc.ipynb`
+- `notebooks/TESS/interm_tess_prf_retrieve/interm_tess_prf_retrieve.ipynb`
 - `notebooks/TESS/interm_tesscut_dss_overlay/interm_tesscut_dss_overlay.ipynb`
 - `notebooks/TESS/interm_tesscut_requests/interm_tesscut_requests.ipynb`
 - `notebooks/Visualizations/mast_sky/mast_sky.ipynb`
+- `notebooks/multi_mission/cloud_data_access/cloud_data_access.ipynb`
 - `notebooks/multi_mission/display_footprints/display_footprints.ipynb`
+- `notebooks/multi_mission/large_downloads/large_downloads.ipynb`
 - `notebooks/multi_mission/missions_mast_search/missions_mast_search.ipynb`
+- `notebooks/multi_mission/resolve_objects/resolve_objects.ipynb`
 - `notebooks/multi_mission/subscriptions/subscriptions.ipynb`
 - `notebooks/multi_mission/wildcard_searches/wildcard_searches.ipynb`
 
@@ -274,32 +273,17 @@ _No resolved failures_
 
 | | Run | Date | Pass | Fail | Total |
 |---|---|---|---|---|---|
-| **Latest** | [#62](https://github.com/spacetelescope/hst_notebooks/actions/runs/52042822175) | 2026-12-27 | 50 | 26 | 77 |
+| **Latest** | [#62](https://github.com/spacetelescope/hst_notebooks/actions/runs/52042822175) | 2026-12-27 | 66 | 11 | 77 |
 | **Previous** | [#61](https://github.com/spacetelescope/hst_notebooks/actions/runs/50569008922) | 2026-12-20 | 68 | 9 | 77 |
 
-- **New failures:** 17
+- **New failures:** 2
 - **Resolved failures:** 0
 - **Consistent failures:** 9
 
-### 🔴 New Failures (17)
+### 🔴 New Failures (2)
 
-- `execute-all / process-notebooks (notebooks/WFC3/ir_ima_visualization/IR_IMA_Visualization_with_an_Example_of_Ti...`
 - `notebooks/ACS/acs_cte_forward_model/acs_cte_forward_model_example.ipynb`
-- `notebooks/ACS/acs_saturation_trails/acs_saturation_trails.ipynb`
-- `notebooks/ACS/acs_sbc_dark_analysis/acs_sbc_dark_analysis.ipynb`
-- `notebooks/COS/DataDl/DataDl.ipynb`
-- `notebooks/DrizzlePac/align_to_catalogs/align_to_catalogs.ipynb`
-- `notebooks/DrizzlePac/drizzle_wfpc2/drizzle_wfpc2.ipynb`
-- `notebooks/HASP/CoaddTutorial/CoaddTutorial.ipynb`
-- `notebooks/HSLA/Intro/Intro.ipynb`
-- `notebooks/STIS/cross-correlation/cross-correlation.ipynb`
-- `notebooks/STIS/drizpac_notebook/STIS_DrizzlePac_Tutorial.ipynb`
-- `notebooks/STIS/low_count_uncertainties/Low_Count_Uncertainties.ipynb`
-- `notebooks/STIS/view_data/view_data.ipynb`
-- `notebooks/WFC3/calwf3_recalibration/calwf3_recal_tvb.ipynb`
-- `notebooks/WFC3/exception_report/wfc3_exception_report.ipynb`
-- `notebooks/WFC3/image_displayer_analyzer/wfc3_image_displayer_analyzer.ipynb`
-- `notebooks/WFC3/uvis_time_dependent_photometry/uvis_timedep_phot.ipynb`
+- `notebooks/DrizzlePac/mask_satellite/mask_satellite.ipynb`
 
 ### 🟢 Resolved Failures (0)
 
@@ -317,7 +301,7 @@ _No resolved failures_
 - `notebooks/WFC3/persistence/wfc3_ir_persistence.ipynb`
 - `notebooks/WFC3/point_spread_function/hst_point_spread_function.ipynb`
 
-### ✅ Consistent Successes (50)
+### ✅ Consistent Successes (66)
 
 <details>
 <summary>Click to expand</summary>
@@ -327,6 +311,7 @@ _No resolved failures_
 - `execute-all / process-notebooks (notebooks/DrizzlePac/use_ds9_regions_in_tweakreg/use_ds9_regions_in_tweakreg.i...`
 - `execute-all / process-notebooks (notebooks/DrizzlePac/using_updated_astrometry_solutions/using_updated_astromet...`
 - `execute-all / process-notebooks (notebooks/STIS/contrast_sensitivity/STIS_Coronagraphic_Observation_Feasibility...`
+- `execute-all / process-notebooks (notebooks/WFC3/ir_ima_visualization/IR_IMA_Visualization_with_an_Example_of_Ti...`
 - `execute-all / process-notebooks (notebooks/WFC3/ir_scattered_light_calwf3_corrections/Correcting_for_Scattered_...`
 - `execute-all / process-notebooks (notebooks/WFC3/ir_scattered_light_manual_corrections/Correcting_for_Scattered_...`
 - `execute-all / process-notebooks (notebooks/WFC3/slitlessutils_UVIS_fullframe_extraction/slitlessutils_UVIS_full...`
@@ -338,10 +323,13 @@ _No resolved failures_
 - `notebooks/ACS/acs_pixel_area_maps/acs_pixel_area_maps.ipynb`
 - `notebooks/ACS/acs_polarization_tools/acs_polarization_tools.ipynb`
 - `notebooks/ACS/acs_reduction/acs_reduction.ipynb`
+- `notebooks/ACS/acs_saturation_trails/acs_saturation_trails.ipynb`
+- `notebooks/ACS/acs_sbc_dark_analysis/acs_sbc_dark_analysis.ipynb`
 - `notebooks/ACS/acs_subarrays/acs_subarrays.ipynb`
 - `notebooks/ACS/hst_orbits_ephem/hst_orbits_ephem.ipynb`
 - `notebooks/COS/AsnFile/AsnFile.ipynb`
 - `notebooks/COS/CalCOS/CalCOS.ipynb`
+- `notebooks/COS/DataDl/DataDl.ipynb`
 - `notebooks/COS/DayNight/DayNight.ipynb`
 - `notebooks/COS/ExceptionReport/ExceptionReport.ipynb`
 - `notebooks/COS/Extract/Extract.ipynb`
@@ -350,52 +338,58 @@ _No resolved failures_
 - `notebooks/DrizzlePac/align_mosaics/align_mosaics.ipynb`
 - `notebooks/DrizzlePac/align_multiple_visits/align_multiple_visits.ipynb`
 - `notebooks/DrizzlePac/align_sparse_fields/align_sparse_fields.ipynb`
+- `notebooks/DrizzlePac/align_to_catalogs/align_to_catalogs.ipynb`
+- `notebooks/DrizzlePac/drizzle_wfpc2/drizzle_wfpc2.ipynb`
 - `notebooks/DrizzlePac/optimize_image_sampling/optimize_image_sampling.ipynb`
+- `notebooks/HASP/CoaddTutorial/CoaddTutorial.ipynb`
 - `notebooks/HASP/DataDiagnostic/DataDiagnostics.ipynb`
 - `notebooks/HASP/Setup/Setup.ipynb`
 - `notebooks/HSLA/COSLifetimePositions/COSLifetimePositions.ipynb`
+- `notebooks/HSLA/Intro/Intro.ipynb`
 - `notebooks/HSLA/Setup/Setup.ipynb`
 - `notebooks/NICMOS/nicmos_unit_conversion/nicmos_unit_conversion.ipynb`
 - `notebooks/STIS/CoronagraphyViz/STIS_Coronagraphy_Visualization_v2.ipynb`
 - `notebooks/STIS/calstis/calstis_2d_ccd.ipynb`
+- `notebooks/STIS/cross-correlation/cross-correlation.ipynb`
 - `notebooks/STIS/custom_ccd_darks/custom_ccd_darks.ipynb`
+- `notebooks/STIS/drizpac_notebook/STIS_DrizzlePac_Tutorial.ipynb`
 - `notebooks/STIS/e1_notebook/wavecal-cross-corr.ipynb`
 - `notebooks/STIS/extraction/1D_Extraction.ipynb`
+- `notebooks/STIS/low_count_uncertainties/Low_Count_Uncertainties.ipynb`
 - `notebooks/STIS/target_acquisition/target_acquisition.ipynb`
 - `notebooks/STIS/time_tag/time_tag.ipynb`
+- `notebooks/STIS/view_data/view_data.ipynb`
+- `notebooks/WFC3/calwf3_recalibration/calwf3_recal_tvb.ipynb`
 - `notebooks/WFC3/calwf3_v1.0_cte/calwf3_with_v1.0_PCTE.ipynb`
+- `notebooks/WFC3/exception_report/wfc3_exception_report.ipynb`
 - `notebooks/WFC3/filter_transformations/filter_transformations.ipynb`
 - `notebooks/WFC3/flux_conversion_tool/flux_conversion_tool.ipynb`
+- `notebooks/WFC3/image_displayer_analyzer/wfc3_image_displayer_analyzer.ipynb`
 - `notebooks/WFC3/photometry_examples/phot_examples.ipynb`
 - `notebooks/WFC3/slitlessutils_IR_extraction/slitlessutils_IR_extraction.ipynb`
 - `notebooks/WFC3/tvb_flattenramp/TVB_flattenramp_notebook.ipynb`
 - `notebooks/WFC3/uvis_amp_equalization/uvis_amp_equalization.ipynb`
 - `notebooks/WFC3/uvis_g280_transit/G280_Exoplanet_Transits.ipynb`
+- `notebooks/WFC3/uvis_time_dependent_photometry/uvis_timedep_phot.ipynb`
 - `notebooks/WFC3/zeropoints/zeropoints.ipynb`
 
 </details>
-
-### ⚪ Other Status Changes (1)
-
-- `notebooks/DrizzlePac/mask_satellite/mask_satellite.ipynb`: `success` → `cancelled`
 
 
 ## `spacetelescope/roman_notebooks`
 
 | | Run | Date | Pass | Fail | Total |
 |---|---|---|---|---|---|
-| **Latest** | [#58](https://github.com/spacetelescope/roman_notebooks/actions/runs/52042704525) | 2026-12-27 | 35 | 3 | 38 |
+| **Latest** | [#58](https://github.com/spacetelescope/roman_notebooks/actions/runs/52042704525) | 2026-12-27 | 38 | 0 | 38 |
 | **Previous** | [#57](https://github.com/spacetelescope/roman_notebooks/actions/runs/50568899597) | 2026-12-20 | 37 | 0 | 38 |
 
-- **New failures:** 3
+- **New failures:** 0
 - **Resolved failures:** 0
 - **Consistent failures:** 0
 
-### 🔴 New Failures (3)
+### 🔴 New Failures (0)
 
-- `notebooks/catalog_database_access/catalog_database_access.ipynb`
-- `notebooks/crds_reference_files/readnoise_reffile.ipynb`
-- `notebooks/stips/stips.ipynb`
+_No new failures_ ✅
 
 ### 🟢 Resolved Failures (0)
 
@@ -405,13 +399,14 @@ _No resolved failures_
 
 _No consistent failures_ ✅
 
-### ✅ Consistent Successes (34)
+### ✅ Consistent Successes (37)
 
 <details>
 <summary>Click to expand</summary>
 
 - `notebooks/aperture_photometry/aperture_photometry.ipynb`
 - `notebooks/background_visualization_tool/RBVT.ipynb`
+- `notebooks/catalog_database_access/catalog_database_access.ipynb`
 - `notebooks/ccs_simulations/ccs_simulations.ipynb`
 - `notebooks/crds_reference_files/area_reffile.ipynb`
 - `notebooks/crds_reference_files/bad_pixels_mask_reffile.ipynb`
@@ -423,6 +418,7 @@ _No consistent failures_ ✅
 - `notebooks/crds_reference_files/linearity_reffile.ipynb`
 - `notebooks/crds_reference_files/photom_reffile.ipynb`
 - `notebooks/crds_reference_files/psf_reffile.ipynb`
+- `notebooks/crds_reference_files/readnoise_reffile.ipynb`
 - `notebooks/crds_reference_files/reference_pixel_reffile.ipynb`
 - `notebooks/crds_reference_files/saturation_reffile.ipynb`
 - `notebooks/data_discovery_and_access/data_discovery_and_access.ipynb`
@@ -439,6 +435,7 @@ _No consistent failures_ ✅
 - `notebooks/rist/rist.ipynb`
 - `notebooks/roman_cutouts/roman_cutouts.ipynb`
 - `notebooks/romanisim/romanisim.ipynb`
+- `notebooks/stips/stips.ipynb`
 - `notebooks/stpsf/stpsf.ipynb`
 - `notebooks/synphot/synphot.ipynb`
 - `notebooks/time_domain_analysis/time_domain_analysis.ipynb`
@@ -456,25 +453,16 @@ _No consistent failures_ ✅
 
 | | Run | Date | Pass | Fail | Total |
 |---|---|---|---|---|---|
-| **Latest** | [#49](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/52042922098) | 2026-12-27 | 7 | 10 | 18 |
-| **Previous** | [#48](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/50569044308) | 2026-12-20 | 18 | 0 | 18 |
+| **Latest** | [#48](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/50569044308) | 2026-12-20 | 18 | 0 | 18 |
+| **Previous** | [#47](https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/49055667808) | 2026-12-13 | 18 | 0 | 18 |
 
-- **New failures:** 10
+- **New failures:** 0
 - **Resolved failures:** 0
 - **Consistent failures:** 0
 
-### 🔴 New Failures (10)
+### 🔴 New Failures (0)
 
-- `notebooks/MIRI/Coronagraphy/JWPipeNB-MIRI-Coron.ipynb`
-- `notebooks/MIRI/LRS-slitless-TSO/JWPipeNB-MIRI-LRS-slitless-TSO.ipynb`
-- `notebooks/MIRI/MRS/JWPipeNB-MIRI-MRS.ipynb`
-- `notebooks/NIRCAM/Coronagraphy/JWPipeNB-nircam-coronagraphy.ipynb`
-- `notebooks/NIRCAM/Imaging/JWPipeNB-nircam-imaging.ipynb`
-- `notebooks/NIRCAM/LW_Grism_Time_Series/JWPipeNB-NIRCam-LWGTS.ipynb`
-- `notebooks/NIRISS/AMI/JWPipeNB-niriss-ami.ipynb`
-- `notebooks/NIRISS/SOSS/JWPipeNB-niriss-soss.ipynb`
-- `notebooks/NIRSPEC/FSlit/JWPipeNB-NIRSpec-FS.ipynb`
-- `notebooks/NIRSPEC/IFU/JWPipeNB-NIRSpec-IFU.ipynb`
+_No new failures_ ✅
 
 ### 🟢 Resolved Failures (0)
 
@@ -484,22 +472,29 @@ _No resolved failures_
 
 _No consistent failures_ ✅
 
-### ✅ Consistent Successes (7)
+### ✅ Consistent Successes (18)
 
 <details>
 <summary>Click to expand</summary>
 
+- `notebooks/MIRI/Coronagraphy/JWPipeNB-MIRI-Coron.ipynb`
 - `notebooks/MIRI/Imaging-TSO/JWPipeNB-MIRI-imaging-TSO.ipynb`
 - `notebooks/MIRI/Imaging/JWPipeNB-MIRI-imaging.ipynb`
 - `notebooks/MIRI/LRS-slit/JWPipeNB-MIRI-LRS-slit.ipynb`
+- `notebooks/MIRI/LRS-slitless-TSO/JWPipeNB-MIRI-LRS-slitless-TSO.ipynb`
+- `notebooks/MIRI/MRS/JWPipeNB-MIRI-MRS.ipynb`
+- `notebooks/NIRCAM/Coronagraphy/JWPipeNB-nircam-coronagraphy.ipynb`
+- `notebooks/NIRCAM/Imaging/JWPipeNB-nircam-imaging.ipynb`
+- `notebooks/NIRCAM/LW_Grism_Time_Series/JWPipeNB-NIRCam-LWGTS.ipynb`
 - `notebooks/NIRCAM/WFSS/JWPipeNB-nircam-wfss.ipynb`
+- `notebooks/NIRISS/AMI/JWPipeNB-niriss-ami.ipynb`
 - `notebooks/NIRISS/Imaging/JWPipeNB-niriss-imaging.ipynb`
+- `notebooks/NIRISS/SOSS/JWPipeNB-niriss-soss.ipynb`
 - `notebooks/NIRISS/WFSS/JWPipeNB-niriss-wfss.ipynb`
 - `notebooks/NIRSPEC/BOTS/JWPipeNB-NIRSpec-BOTS.ipynb`
+- `notebooks/NIRSPEC/FSlit/JWPipeNB-NIRSpec-FS.ipynb`
+- `notebooks/NIRSPEC/IFU/JWPipeNB-NIRSpec-IFU.ipynb`
+- `notebooks/NIRSPEC/MOS/JWPipeNB-NIRSpec-MOS.ipynb`
 
 </details>
-
-### ⚪ Other Status Changes (1)
-
-- `notebooks/NIRSPEC/MOS/JWPipeNB-NIRSpec-MOS.ipynb`: `success` → `cancelled`
 

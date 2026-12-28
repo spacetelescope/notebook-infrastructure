@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T04:06:06Z",
+  "generated_at": "2026-12-28T20:25:24Z",
   "workflow_name": "Notebook CI - Scheduled",
   "repos": {
     "spacetelescope/hellouniverse": [
@@ -454,7 +454,7 @@
         "consistent_failures": 1
       },
       {
-        "timestamp": "2026-12-28T04:06:06Z",
+        "timestamp": "2026-12-28T20:25:24Z",
         "latest_run_number": 47,
         "latest_run_created_at": "2026-12-27T02:09:44Z",
         "latest_run_url": "https://github.com/spacetelescope/hellouniverse/actions/runs/52042460943",
@@ -924,22 +924,22 @@
         "consistent_failures": 8
       },
       {
-        "timestamp": "2026-12-28T04:06:06Z",
+        "timestamp": "2026-12-28T20:25:24Z",
         "latest_run_number": 69,
         "latest_run_created_at": "2026-12-27T02:15:11Z",
         "latest_run_url": "https://github.com/spacetelescope/mast_notebooks/actions/runs/52043052147",
         "previous_run_number": 68,
         "previous_run_created_at": "2026-12-20T02:13:51Z",
         "previous_run_url": "https://github.com/spacetelescope/mast_notebooks/actions/runs/50569176541",
-        "fail_latest": 36,
-        "pass_latest": 65,
+        "fail_latest": 21,
+        "pass_latest": 80,
         "total_latest": 101,
         "fail_previous": 14,
         "pass_previous": 87,
         "total_previous": 101,
-        "new_failures": 22,
-        "resolved_failures": 0,
-        "consistent_failures": 14
+        "new_failures": 8,
+        "resolved_failures": 1,
+        "consistent_failures": 13
       }
     ],
     "spacetelescope/jdat_notebooks": [
@@ -1394,7 +1394,7 @@
         "consistent_failures": 6
       },
       {
-        "timestamp": "2026-12-28T04:06:06Z",
+        "timestamp": "2026-12-28T20:25:24Z",
         "latest_run_number": 60,
         "latest_run_created_at": "2026-12-27T02:11:58Z",
         "latest_run_url": "https://github.com/spacetelescope/jdat_notebooks/actions/runs/52042710922",
@@ -1864,20 +1864,20 @@
         "consistent_failures": 9
       },
       {
-        "timestamp": "2026-12-28T04:06:06Z",
+        "timestamp": "2026-12-28T20:25:24Z",
         "latest_run_number": 62,
         "latest_run_created_at": "2026-12-27T02:12:59Z",
         "latest_run_url": "https://github.com/spacetelescope/hst_notebooks/actions/runs/52042822175",
         "previous_run_number": 61,
         "previous_run_created_at": "2026-12-20T02:12:01Z",
         "previous_run_url": "https://github.com/spacetelescope/hst_notebooks/actions/runs/50569008922",
-        "fail_latest": 26,
-        "pass_latest": 50,
+        "fail_latest": 11,
+        "pass_latest": 66,
         "total_latest": 77,
         "fail_previous": 9,
         "pass_previous": 68,
         "total_previous": 77,
-        "new_failures": 17,
+        "new_failures": 2,
         "resolved_failures": 0,
         "consistent_failures": 9
       }
@@ -2334,43 +2334,25 @@
         "consistent_failures": 0
       },
       {
-        "timestamp": "2026-12-28T04:06:06Z",
+        "timestamp": "2026-12-28T20:25:24Z",
         "latest_run_number": 58,
         "latest_run_created_at": "2026-12-27T02:11:54Z",
         "latest_run_url": "https://github.com/spacetelescope/roman_notebooks/actions/runs/52042704525",
         "previous_run_number": 57,
         "previous_run_created_at": "2026-12-20T02:10:50Z",
         "previous_run_url": "https://github.com/spacetelescope/roman_notebooks/actions/runs/50568899597",
-        "fail_latest": 3,
-        "pass_latest": 35,
+        "fail_latest": 0,
+        "pass_latest": 38,
         "total_latest": 38,
         "fail_previous": 0,
         "pass_previous": 37,
         "total_previous": 38,
-        "new_failures": 3,
+        "new_failures": 0,
         "resolved_failures": 0,
         "consistent_failures": 0
       }
     ],
     "spacetelescope/jwst-pipeline-notebooks": [
-      {
-        "timestamp": "2026-07-08T16:34:19Z",
-        "latest_run_number": 24,
-        "latest_run_created_at": "2026-07-05T03:14:26Z",
-        "latest_run_url": "https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/28727930274",
-        "previous_run_number": 23,
-        "previous_run_created_at": "2026-06-28T03:18:53Z",
-        "previous_run_url": "https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/28309871466",
-        "fail_latest": 0,
-        "pass_latest": 17,
-        "total_latest": 17,
-        "fail_previous": 0,
-        "pass_previous": 17,
-        "total_previous": 17,
-        "new_failures": 0,
-        "resolved_failures": 0,
-        "consistent_failures": 0
-      },
       {
         "timestamp": "2026-07-13T15:28:35Z",
         "latest_run_number": 25,
@@ -2818,6 +2800,24 @@
         "pass_previous": 18,
         "total_previous": 18,
         "new_failures": 10,
+        "resolved_failures": 0,
+        "consistent_failures": 0
+      },
+      {
+        "timestamp": "2026-12-28T20:25:24Z",
+        "latest_run_number": 48,
+        "latest_run_created_at": "2026-12-20T02:12:23Z",
+        "latest_run_url": "https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/50569044308",
+        "previous_run_number": 47,
+        "previous_run_created_at": "2026-12-13T02:18:44Z",
+        "previous_run_url": "https://github.com/spacetelescope/jwst-pipeline-notebooks/actions/runs/49055667808",
+        "fail_latest": 0,
+        "pass_latest": 18,
+        "total_latest": 18,
+        "fail_previous": 0,
+        "pass_previous": 18,
+        "total_previous": 18,
+        "new_failures": 0,
         "resolved_failures": 0,
         "consistent_failures": 0
       }
